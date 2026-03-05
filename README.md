@@ -21,3 +21,22 @@ A seamless, automated bridge that extracts financial data from an [Actual Budget
    ```bash
    git clone [https://github.com/yourusername/actual-to-pta.git](https://github.com/yourusername/actual-to-pta.git)
    cd actual-to-pta
+
+## Configuration
+
+1. Secure Credentials
+For security, this project uses dotenv. Never commit your .env file to version control!
+
+Create a .env file in the root of the project.
+
+```plaintext
+```plaintext
+ACTUAL_SERVER_URL="[https://your-instance.pikapod.net](https://your-instance.pikapod.net)"
+ACTUAL_PASSWORD="your_actual_password"
+ACTUAL_SYNC_ID="your-sync-id-here"
+```
+
+2. Map Your Liabilities
+Actual Budget's API does not expose internal account types (credit or mortgage eg), you must manually declare your liability accounts.
+
+Open export.js and update the liabilityAccounts array with the exact names of your credit cards or loans as they appear in Actual Budget:
