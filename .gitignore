@@ -1,0 +1,15 @@
+# Ignore Node Modules
+node_modules/
+
+# Ignore Actual Budget Database Downloads
+actual-sync-data/
+
+# Ignore Secrets
+.env
+
+# Ignore Personal Ledger
+*.beancount
+*.cache
+
+# Ignore Cron Job Logs 
+sync.log
